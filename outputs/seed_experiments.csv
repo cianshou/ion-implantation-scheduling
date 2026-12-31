@@ -1,0 +1,21 @@
+﻿method,seed,episodes,makespan,setup_count,scrap_pieces,reward,gap,optimal,plan
+Q-learning,0,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Q-learning,1,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Q-learning,2,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Q-learning,3,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Q-learning,4,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Q-learning,5,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Q-learning,6,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Q-learning,7,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Q-learning,8,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Q-learning,9,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Double Q-learning,0,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Double Q-learning,1,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Double Q-learning,2,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Double Q-learning,3,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Double Q-learning,4,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Double Q-learning,5,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Double Q-learning,6,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Double Q-learning,7,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Double Q-learning,8,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1
+Double Q-learning,9,2000,17,0,0,-0.21794871794871795,0.0,True,J1->M2 | J2->M1 | J3->M2 | J4->M1

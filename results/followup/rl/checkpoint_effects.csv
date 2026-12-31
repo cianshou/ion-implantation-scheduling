@@ -1,0 +1,3 @@
+﻿scale,scenario,baseline,variant,n_cases,n_pairs,interval_unit,n_interval_units,baseline_cost_mean,variant_cost_mean,delta_cost_mean,delta_cost_ci_low,delta_cost_ci_high,better_cases,tied_cases,worse_cases,better_pairs,tied_pairs,worse_pairs,delta_makespan_mean,delta_setup_count_mean,delta_scrap_pieces_mean,delta_urgent_scrapped_jobs_mean
+M,surge,IQRL,DQIAM,5,15,case,5,-0.004028814457014455,0.003205113130799601,0.007233927587814056,-0.01636342527858995,0.031214991949493696,3,0,2,9,0,6,-1.1320999999999837,0.4,86.66666666666667,0
+S,normal,IQRL,DQIAM,5,15,case,5,-0.01909975075663163,0.0038364726129013166,0.02293622336953295,-0.044151982078214955,0.09002442881728086,2,0,3,4,2,9,19.894266666666663,0.4,-10,0

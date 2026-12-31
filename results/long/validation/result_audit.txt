@@ -1,0 +1,6 @@
+Profile: long
+All 8 source hashes matched
+27 result rows and 9 cases passed accounting and bounds checks
+27 representative schedules / 2880 lot records passed timing, setup and feasibility checks
+864000 recorded learning episodes passed trace length and schedule checks
+Computed case means and sample standard deviations reconciled with CSV summaries

@@ -1,0 +1,6 @@
+Profile: semester
+All 8 source hashes matched
+2610 result rows and 270 cases passed accounting and bounds checks
+81 representative schedules / 8640 lot records passed timing, setup and feasibility checks
+27000 recorded learning episodes passed trace length and schedule checks
+Computed case means and sample standard deviations reconciled with CSV summaries

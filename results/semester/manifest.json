@@ -1,0 +1,158 @@
+{
+  "profile": "semester",
+  "settings": {
+    "repeats": 30,
+    "episodes": 1000,
+    "population": 24,
+    "generations": 18,
+    "sensitivity_repeats": 30,
+    "epsilon_decay": 0.0025
+  },
+  "config": {
+    "scales": {
+      "S": {
+        "jobs": 50,
+        "machines": [
+          3,
+          3,
+          3,
+          1
+        ]
+      },
+      "M": {
+        "jobs": 100,
+        "machines": [
+          3,
+          3,
+          3,
+          1
+        ]
+      },
+      "L": {
+        "jobs": 150,
+        "machines": [
+          5,
+          5,
+          4,
+          1
+        ]
+      }
+    },
+    "scenarios": [
+      "normal",
+      "urgent",
+      "surge"
+    ],
+    "methods": [
+      "Fixed",
+      "Greedy",
+      "SPT",
+      "GA",
+      "PSO",
+      "QRL",
+      "IQRL",
+      "DQIAM",
+      "SlackAware"
+    ],
+    "weights": {
+      "A": [
+        0.5,
+        0.3,
+        0.2
+      ],
+      "B": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "C": [
+        0.6,
+        0.2,
+        0.2
+      ]
+    },
+    "case_settings": {
+      "release_gap": 15,
+      "wave_size": 4,
+      "normal_wait": 240,
+      "urgent_wait": 120,
+      "urgent_fraction": 0.2,
+      "surge_fraction": 0.55,
+      "surge_center": 0.33,
+      "surge_width": 6,
+      "minrun_mode": "hard"
+    },
+    "rl": {
+      "gamma": 0.9,
+      "epsilon_decay": 1e-05,
+      "invalid_penalty": -0.05,
+      "state": "job"
+    },
+    "profiles": {
+      "quick": {
+        "repeats": 2,
+        "episodes": 12,
+        "population": 8,
+        "generations": 3,
+        "sensitivity_repeats": 0
+      },
+      "semester": {
+        "repeats": 30,
+        "episodes": 1000,
+        "population": 24,
+        "generations": 18,
+        "sensitivity_repeats": 30,
+        "epsilon_decay": 0.0025
+      },
+      "long": {
+        "repeats": 1,
+        "episodes": 32000,
+        "population": 20,
+        "generations": 12,
+        "sensitivity_repeats": 0
+      },
+      "paper_budget": {
+        "repeats": 30,
+        "episodes": 32000,
+        "population": 100,
+        "generations": 200,
+        "sensitivity_repeats": 30
+      }
+    }
+  },
+  "scales": [
+    "S",
+    "M",
+    "L"
+  ],
+  "scenarios": [
+    "normal",
+    "urgent",
+    "surge"
+  ],
+  "methods": [
+    "Fixed",
+    "Greedy",
+    "SPT",
+    "GA",
+    "PSO",
+    "QRL",
+    "IQRL",
+    "DQIAM",
+    "SlackAware"
+  ],
+  "rows": 2610,
+  "input_sha256": {
+    "tool.txt.1l": "89bc308b59dfbcf2a26d2e4bb9f7e5aa45b187a9f95601b6ffd4c17e27a1b024",
+    "part.txt": "b125e7826f7e03eaf18e5d0f2c0876cf7daf2c7b7826a0f5b22c60338b307b86",
+    "order.txt": "2d1f7811af2a09970853b6f053aabd43268b713f91e39ae8d43e0103e1ec2446",
+    "route_3.txt": "21f8e94fd36b66c869efa482056257c1c8c908b1550731e7fde9f9f2e96b74ef",
+    "route_4.txt": "f9daf7e844299bfb5722172b4fde6b8354a761d6fcc4fd40a27d53cc43278ac9",
+    "setup.txt": "bacd8cfdf6ab6599821bb430033dda12802d7424f93501c4dea8d7d1a739cdb7",
+    "setupgrp.txt": "e557590f4bc776607f1100b9cdd27ce373ca0ddec831b56f2ca58465ed0792f1",
+    "implant_case_30.json": "b32ebcc74d25f5a83c2f0ce4b468c7668d8cec0f0c59eff77dc5a54941d2f006"
+  },
+  "python": "3.12.16",
+  "workers": 7,
+  "elapsed_seconds": 161.5411115009997
+}

@@ -1,0 +1,3 @@
+﻿method,makespan,setup_count,setup_minutes,scrap_pieces,completed_jobs,scrapped_jobs,minrun_blocked_jobs,used_machines,invalid_attempts,cost,reward
+Fixed,292.355,3,216.0,0,30,0,0,3,0,0.0824002807538772,-0.0824002807538772
+Greedy,160.73,10,720.0,0,30,0,0,10,0,0.12880845932366708,-0.12880845932366708
